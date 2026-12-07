@@ -56,7 +56,7 @@ public final class DynamicLoginEndpoint {
             }
             return loginAddress
         } catch {
-            return nil
+            return "error"
         }
     }
 
